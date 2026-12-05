@@ -1,0 +1,162 @@
+{
+  "last_checked": "2026-10-23T19:14:49.669Z",
+  "source_type": "official retailer homepage metadata; images may use retailer Open Graph metadata; no product inventory/prices scraped",
+  "brands": [
+    {
+      "name": "ASOS",
+      "categories": [
+        "Workwear",
+        "All-in-one"
+      ],
+      "url": "https://www.asos.com/women/",
+      "summary": "Broad online fashion destination for contemporary outfits, blazers, trousers and dresses.",
+      "fallback_image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=82",
+      "image": "",
+      "site_title": "",
+      "meta_description": "",
+      "sync_status": "failed",
+      "last_synced_at": "2026-10-23T19:14:29.649Z",
+      "sync_error": "fetch failed"
+    },
+    {
+      "name": "Reiss",
+      "categories": [
+        "Workwear"
+      ],
+      "url": "https://www.reiss.com/",
+      "summary": "Premium tailoring, refined separates and occasion dressing.",
+      "fallback_image": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=900&q=82",
+      "image": "",
+      "site_title": "",
+      "meta_description": "",
+      "sync_status": "failed",
+      "last_synced_at": "2026-10-23T19:14:34.654Z",
+      "sync_error": "fetch failed"
+    },
+    {
+      "name": "Karen Millen",
+      "categories": [
+        "Workwear"
+      ],
+      "url": "https://www.karenmillen.com/",
+      "summary": "Structured dresses, tailored suits and sophisticated wardrobe pieces.",
+      "fallback_image": "https://images.unsplash.com/photo-1485968579580-b6d095142e6e?auto=format&fit=crop&w=900&q=82",
+      "image": "",
+      "site_title": "",
+      "meta_description": "",
+      "sync_status": "failed",
+      "last_synced_at": "2026-10-23T19:14:34.652Z",
+      "sync_error": "fetch failed"
+    },
+    {
+      "name": "Zara UK",
+      "categories": [
+        "Workwear",
+        "All-in-one"
+      ],
+      "url": "https://www.zara.com/uk/",
+      "summary": "Contemporary silhouettes, seasonal fashion and selected lingerie/nightwear.",
+      "fallback_image": "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=900&q=82",
+      "image": "",
+      "site_title": "",
+      "meta_description": "",
+      "sync_status": "failed",
+      "last_synced_at": "2026-10-23T19:14:39.658Z",
+      "sync_error": "fetch failed"
+    },
+    {
+      "name": "Mango UK",
+      "categories": [
+        "Workwear",
+        "All-in-one"
+      ],
+      "url": "https://shop.mango.com/gb/en/c/women",
+      "summary": "Modern wardrobe staples, workwear separates and occasion looks.",
+      "fallback_image": "https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?auto=format&fit=crop&w=900&q=82",
+      "image": "",
+      "site_title": "",
+      "meta_description": "",
+      "sync_status": "failed",
+      "last_synced_at": "2026-10-23T19:14:39.660Z",
+      "sync_error": "fetch failed"
+    },
+    {
+      "name": "Boux Avenue",
+      "categories": [
+        "Lingerie"
+      ],
+      "url": "https://www.bouxavenue.com/",
+      "summary": "Lingerie, pyjamas, loungewear and swimwear.",
+      "fallback_image": "https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=900&q=82",
+      "image": "",
+      "site_title": "",
+      "meta_description": "",
+      "sync_status": "failed",
+      "last_synced_at": "2026-10-23T19:14:44.663Z",
+      "sync_error": "fetch failed"
+    },
+    {
+      "name": "Ann Summers",
+      "categories": [
+        "Lingerie"
+      ],
+      "url": "https://www.annsummers.com/",
+      "summary": "Lingerie, intimate apparel and nightwear; some items are age-restricted.",
+      "fallback_image": "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=900&q=82",
+      "image": "",
+      "site_title": "",
+      "meta_description": "",
+      "sync_status": "failed",
+      "last_synced_at": "2026-10-23T19:14:39.662Z",
+      "sync_error": "fetch failed"
+    },
+    {
+      "name": "Pour Moi",
+      "categories": [
+        "Lingerie"
+      ],
+      "url": "https://www.pourmoi.co.uk/",
+      "summary": "Lingerie, swimwear and nightwear.",
+      "fallback_image": "https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=900&q=82",
+      "image": "",
+      "site_title": "",
+      "meta_description": "",
+      "sync_status": "failed",
+      "last_synced_at": "2026-10-23T19:14:49.668Z",
+      "sync_error": "fetch failed"
+    },
+    {
+      "name": "Marks & Spencer",
+      "categories": [
+        "All-in-one"
+      ],
+      "url": "https://www.marksandspencer.com/",
+      "summary": "Womenswear, workwear, lingerie, nightwear and home collections.",
+      "fallback_image": "https://images.unsplash.com/photo-1551232864-3f0890e580d9?auto=format&fit=crop&w=900&q=82",
+      "image": "",
+      "site_title": "",
+      "meta_description": "",
+      "sync_status": "failed",
+      "last_synced_at": "2026-10-23T19:14:44.664Z",
+      "sync_error": "fetch failed"
+    },
+    {
+      "name": "Next UK",
+      "categories": [
+        "All-in-one"
+      ],
+      "url": "https://www.next.co.uk/",
+      "summary": "Womenswear, tailored looks, casual fashion, nightwear and accessories.",
+      "fallback_image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=900&q=82",
+      "image": "",
+      "site_title": "",
+      "meta_description": "",
+      "sync_status": "failed",
+      "last_synced_at": "2026-10-23T19:14:49.669Z",
+      "sync_error": "fetch failed"
+    }
+  ],
+  "sync_enabled": true,
+  "sync_interval_hours": 24,
+  "ai_enrichment": "not configured"
+}

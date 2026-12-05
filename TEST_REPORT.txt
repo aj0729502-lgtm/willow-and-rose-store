@@ -1,0 +1,12 @@
+Willow & Rose update test report
+
+Static checks completed: node --check server.js and brand-sync.js; inline JavaScript from public/index.html, public/ai-agent.html and public/admin.html extracted and checked with node --check.
+
+Virtual try-on integration code: FASHN API v1.6 server adapter added. It requires FASHN_API_KEY and provider credits; it has NOT been live-tested because no API key is configured. Customer images are not written to Willow disk/database; provider receives images only after the 18+ confirmation and explicit consent.
+
+3D body scan: intentionally disabled. It needs a separate vetted measurement provider, verified adult age assurance, an OTP/email delivery provider and privacy/retention review. No body-scan photos are collected by the disabled feature.
+
+Brand sync: scheduled on server start when BRAND_SYNC_ENABLED=true, then every BRAND_SYNC_INTERVAL_HOURS. Network success cannot be guaranteed until run on a networked host; each retailer may block requests.
+AI summary generation: disabled unless OPENAI_API_KEY is configured by the site owner in server environment variables.
+Data scope: official homepage metadata and Open Graph images only; no product catalogue, prices, stock, or checkout/payment data imported.
+Deployment: not deployed to public hosting by this file-generation step. Full runtime test is pending because dependencies/provider credentials are not available in this workspace.

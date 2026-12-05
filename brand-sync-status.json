@@ -1,0 +1,12 @@
+{
+  "enabled": true,
+  "running": false,
+  "last_run": "2026-10-23T19:14:29.564Z",
+  "last_success": null,
+  "last_error": "All retailer requests failed",
+  "total": 10,
+  "succeeded": 0,
+  "failed": 10,
+  "ai_enrichment": "disabled: add OPENAI_API_KEY to .env for AI-written summaries",
+  "message": "Sync finished: 0 succeeded, 10 failed. Product stock and prices are not synced."
+}
