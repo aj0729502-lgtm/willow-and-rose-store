@@ -2,19 +2,13 @@ services:
   - type: web
     name: willow-and-rose-store
     runtime: node
-    plan: starter
+    plan: free
     buildCommand: npm install --no-audit --no-fund
     startCommand: npm start
     healthCheckPath: /api/health
-    disk:
-      name: willow-and-rose-data
-      mountPath: /var/data
-      sizeGB: 1
     envVars:
       - key: NODE_ENV
         value: production
-      - key: DATA_DIR
-        value: /var/data
       - key: BRAND_SYNC_ENABLED
         value: "true"
       - key: BRAND_SYNC_INTERVAL_HOURS
